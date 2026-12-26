@@ -30,7 +30,7 @@ I like software that is **clean to read, quick to respond, and pleasant to use**
 
 **Interface**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap" height="48" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind, Bootstrap" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,bootstrap" height="48" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind, Bootstrap" />
 
 **Logic and data**
 
