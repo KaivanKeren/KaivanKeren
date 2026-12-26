@@ -1,0 +1,77 @@
+name: Update profile assets
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#0e7490&color_dots=#ebedf0,#a5f3fc,#22d3ee,#0891b2,#155e75
+            dist/snake-dark.svg?color_snake=#f472b6&color_dots=#161b22,#0c4a6e,#0e7490,#06b6d4,#67e8f9
+
+      - name: Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=C9D1D9
+          path: dist/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Stats card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&title_color=0E7490&icon_color=0E7490
+          path: dist/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=C9D1D9
+          path: dist/langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Languages card (light)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&title_color=0E7490
+          path: dist/langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      # If the streak service is down, keep the previous image
+      - name: Streak cards
+        env:
+          USER_NAME: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
+        run: |
+          mkdir -p dist
+          base="https://streak-stats.demolab.com/?user=${USER_NAME}&hide_border=true"
+          old="https://raw.githubusercontent.com/${REPO}/output"
+          dark="&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=F472B6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00D9FF&sideLabels=C9D1D9&dates=8B949E"
+          light="&ring=0E7490&fire=DB2777&currStreakLabel=0E7490"
+          curl -fsSL "${base}${dark}" -o dist/streak-dark.svg || curl -fsSL "${old}/streak-dark.svg" -o dist/streak-dark.svg || true
+          curl -fsSL "${base}${light}" -o dist/streak-light.svg || curl -fsSL "${old}/streak-light.svg" -o dist/streak-light.svg || true
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
