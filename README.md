@@ -1,121 +1,68 @@
-# Hi, I'm Ismail 👨‍💻
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Full+Stack+Developer;IT+Enthusiast" alt="Typing SVG" />
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=KaivanKeren&style=for-the-badge&color=00d9ff&labelColor=1a1a1a" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/KaivanKeren?style=for-the-badge&color=00d9ff&labelColor=1a1a1a" alt="Followers"/>
-</div>
-
----
-
-## 🚀 About Me
-
-```javascript
-const ismail = {
-    title: "Full Stack Developer",
-    location: "Indonesia",
-    currentFocus: "Building scalable web applications",
-    interests: ["Modern Web Development","Distributed Systems","Open Source", "System Architecture"],
-};
-```
-
-- 🔭 **Currently Working On:** Innovative web solutions, and exploring system architecture
-- 🌱 **Learning:** Advanced software design patterns, distributed systems, and emerging technologies  
-- 🤝 **Open To:** Collaborations on impactful projects and knowledge-sharing opportunities
-- 💡 **Passionate About:** Clean code practices, performance optimization, and user experience
-- 📫 **Reach Me:** [x.iml.7122@gmail.com](mailto:x.iml.7122@gmail.com)
-
----
-
-## 🛠️ Tech Stack & Tools
-
 <div align="center">
 
-### Frontend Development  
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap&theme=dark" height="45" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:00D9FF&height=190&section=header&text=Ismail&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full%20Stack%20Developer%20%C2%B7%20Indonesia&descAlignY=58&descSize=18" width="100%" alt="Ismail, Full Stack Developer" />
 
-### Backend Development  
-<p>
-  <img src="https://skillicons.dev/icons?i=express,nodejs,nestjs,php,laravel,go,python,cs&theme=dark" height="45" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=600&lines=Building+scalable+web+applications;Exploring+system+%26+software+architecture;Learning+distributed+systems" alt="What I do" />
 
-### Database & Cloud  
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,docker,nginx&theme=dark" height="45" />
-</p>
-
-### Development Tools & IDE
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,npm,debian,ubuntu&theme=dark" height="45" />
+  <a href="https://ismail-dev.my.id"><img src="https://img.shields.io/badge/Portfolio-ismail--dev.my.id-0E7490?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/ismail-b6608833a"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square" alt="LinkedIn" /></a>
+  <a href="mailto:x.iml.7122@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=KaivanKeren&style=flat-square&color=00d9ff&label=Profile+views" alt="Profile views" />
 </p>
 
 </div>
 
+## About me
 
----
+I'm a full stack developer from Indonesia, studying Information Systems, with a background in computer networking. I like working across the whole path, from the interface down to the server it runs on.
 
-## 📊 GitHub Analytics
+- 🔭 **Working on:** web applications and system architecture
+- 🌱 **Learning:** software design patterns and distributed systems
+- 💡 **I care about:** clean code, performance, and user experience
+- 🤝 **Open to:** collaboration on impactful projects
+
+## Tech stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap" height="36" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind, Bootstrap" /> |
+| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,php,laravel,go,python,fastapi,cs,dotnet" height="36" alt="Node.js, Express, NestJS, PHP, Laravel, Go, Python, FastAPI, C#, .NET" /> |
+| **Database** | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" height="36" alt="PostgreSQL, MySQL, MongoDB" /> |
+| **DevOps** | <img src="https://skillicons.dev/icons?i=docker,nginx,githubactions,debian,ubuntu" height="36" alt="Docker, Nginx, GitHub Actions, Debian, Ubuntu" /> |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" height="36" alt="Git, GitHub, VS Code, Postman, npm" /> |
+
+## GitHub stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=KaivanKeren&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=FFFFFF" alt="GitHub Stats"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KaivanKeren&layout=compact&theme=react&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" alt="Top Languages"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/stats-dark.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/stats-light.svg" alt="GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/langs-dark.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/langs-light.svg" alt="Most used languages" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/streak-dark.svg" />
+  <img height="170" src="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/streak-light.svg" alt="Contribution streak" />
+</picture>
+
 </div>
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KaivanKeren&theme=react&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=FFFFFF" alt="GitHub Streak"/>
-</div>
+## Contribution snake 🐍
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KaivanKeren&custom_title=Contribution%20Graph&bg_color=0D1117&color=FFFFFF&line=00D9FF&point=FF6B6B&area=true&hide_border=true" alt="Contribution Graph"/>
-</div>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/snake-dark.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/snake-light.svg" alt="Snake eating my contribution graph" />
+</picture>
 
-## 🏆 Achievements & Recognition
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0E7490,100:0D1117&height=110&section=footer" width="100%" alt="" />
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=KaivanKeren&theme=algolia&no-frame=true&no-bg=true&margin-w=15&row=1&column=7" alt="GitHub Trophies"/>
-</div>
+<sub><i>Building the future, one commit at a time</i></sub>
 
----
-
-## 💼 Professional Links
-
-<div align="center">
-  <a href="mailto:x.iml.7122@gmail.com">
-    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://ismail-dev.my.id" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/ismail-b6608833a" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-</div>
-
----
-
-## 🐍 Contribution Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/github-contribution-grid-snake.svg">
-    <img alt="Snake eating contributions" src="https://raw.githubusercontent.com/KaivanKeren/KaivanKeren/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=16&fontColor=ffffff&animation=twinkling" alt="Footer"/>
-</div>
-
-<div align="center">
-  <sub>✨ <i>Building the future, one commit at a time</i> ✨</sub>
 </div>
